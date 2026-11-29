@@ -28,6 +28,13 @@ Eliminate predictable AI writing patterns from prose.
 
 8. **Cut quotables.** If it sounds like a pull-quote, rewrite it.
 
+## When Editing
+
+1. **Argument before wording.** Check each paragraph's claim, links, and evidence first. Fixing them may mean reordering, splitting, or rewriting the paragraph. Do that instead of patching one sentence.
+2. **Then apply the phrase and structure rules.**
+3. **Reread after cutting.** A deletion can break the link between its neighbours.
+4. **Flag what you can't fix.** If a fix needs a fact you don't have (which state? a comparable figure?), ask the author. Never invent it.
+
 ## Quick Checks
 
 Before delivering prose:
