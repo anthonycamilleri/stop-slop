@@ -95,6 +95,7 @@ Test: does the number count things in the world, or things on the page? "Three s
 | "Covered 4 of 5 areas" / "All 8 points addressed" | Coverage score for the writing itself |
 | "That's 3 changes in total." | Closing tally. Adds nothing. |
 | "The first wall is... The second wall is..." | Listicle dressed as prose. Open each paragraph on its point. |
+| "We sort X into six models by A and B (Table 1). The range runs from X to Y." | Narrating a table. Say why the table is needed or what it shows; the table shows its own layout. |
 
 **Instead:** Drop the number. If some items matter more, name them: "Methods B and E matter; skip the rest." Keep a count only when it is the answer the reader asked for ("How many tests fail?") or counts something outside the text.
 
@@ -110,6 +111,17 @@ A trailing "-ing" clause that pins significance onto a plain fact. The fact is t
 | "..., contributing to the region's rich heritage" | Legacy talk with no content |
 
 **Instead:** End the sentence at the fact. If the effect matters, state it as its own claim with evidence: "Visitor numbers doubled after 2010."
+
+## Argument Gaps
+
+Cutting filler can cut the reasoning with it. Every sentence must say what it claims and how it follows from the one before.
+
+| Pattern | Fix |
+|---------|-----|
+| Two true sentences with no stated relation | Name the link: because, so, but, which means. If you can't, the sentence is in the wrong place or the argument has a gap. |
+| Stranded fact ("One Member State issues wallet attestations.") | Say what it shows. Scarcity: "Only one Member State..." Identity: name the state. |
+| Mismatched comparison ("76 000 credentials issued, against 4.5 million graduates") | Compare like with like: same unit, population, period. The number must test the claim it follows. |
+| Paragraph of equal-weight facts on different topics | One claim per paragraph. Each sentence serves it, or it moves. |
 
 ## Narrator-from-a-Distance
 
