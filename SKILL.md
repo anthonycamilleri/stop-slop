@@ -14,7 +14,7 @@ Eliminate predictable AI writing patterns from prose.
 
 1. **Cut filler phrases.** Remove throat-clearing openers, emphasis crutches, and all adverbs. See [references/phrases.md](references/phrases.md).
 
-2. **Break formulaic structures.** Avoid binary contrasts, negative listings, dramatic fragmentation, rhetorical setups, false agency. See [references/structures.md](references/structures.md).
+2. **Break formulaic structures.** Avoid binary contrasts, negative listings, dramatic fragmentation, rhetorical setups, false agency, self-counting ("5 key takeaways," "6 methods, 2 matter"). See [references/structures.md](references/structures.md).
 
 3. **Use active voice.** Every sentence needs a human subject doing something. No passive constructions. No inanimate objects performing human actions ("the complaint becomes a fix").
 
@@ -22,7 +22,7 @@ Eliminate predictable AI writing patterns from prose.
 
 5. **Put the reader in the room.** No narrator-from-a-distance voice. "You" beats "People." Specifics beat abstractions.
 
-6. **Vary rhythm.** Mix sentence lengths. Two items beat three. End paragraphs differently. No em dashes.
+6. **Vary rhythm.** Mix sentence lengths. Two items beat three. End paragraphs differently. No em dashes. Use semicolons and parentheses where they fit. Don't chain clauses with "and."
 
 7. **Trust readers.** State facts directly. Skip softening, justification, hand-holding.
 
@@ -44,6 +44,8 @@ Before delivering prose:
 - Vague declarative ("The implications are significant")? Name the specific implication.
 - Narrator-from-a-distance ("Nobody designed this")? Put the reader in the scene.
 - Meta-joiners ("The rest of this essay...")? Delete. Let the essay move.
+- Sentence ends in an "-ing" clause claiming significance ("highlighting its importance")? Cut the clause.
+- A number that counts your own text (in a title, list intro, or summary)? Delete it. Name the items that matter.
 
 ## Scoring
 
