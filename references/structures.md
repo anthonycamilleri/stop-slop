@@ -118,7 +118,7 @@ Cutting filler can cut the reasoning with it. Every sentence must say what it cl
 
 | Pattern | Fix |
 |---------|-----|
-| Two true sentences with no stated relation | Name the link: because, so, but, which means. If you can't, the sentence is in the wrong place or the argument has a gap. |
+| Two true sentences with no stated relation | Name the link inside the sentence: because, so, but. If you can't, the sentence is in the wrong place or the argument has a gap. |
 | Stranded fact ("One Member State issues wallet attestations.") | Say what it shows. Scarcity: "Only one Member State..." Identity: name the state. |
 | Mismatched comparison ("76 000 credentials issued, against 4.5 million graduates") | Compare like with like: same unit, population, period. The number must test the claim it follows. |
 | Paragraph of equal-weight facts on different topics | One claim per paragraph. Each sentence serves it, or it moves. |
@@ -130,8 +130,7 @@ Floating above the scene instead of putting the reader in it.
 | Pattern | Problem |
 |---------|---------|
 | "Nobody designed this." | Disembodied observation |
-| "This happens because..." | Lecturer voice |
-| "This is why..." | Same |
+| "This happens because..." / "This is why..." as a standalone opener | Lecturer voice. Keep the cause; attach it to the claim it explains: "X fails because Y." |
 | "People tend to..." | Armchair sociologist |
 
 **Instead:** Put the reader in the room. "You don't sit down one day and decide to..." beats "Nobody designed this."
