@@ -42,9 +42,9 @@ Replace with plain language.
 | Unpack (analysis) | Explain, examine |
 | Lean into | Accept, embrace |
 | Landscape (context) | Situation, field |
-| Game-changer | Significant, important |
+| Game-changer | Name what changed |
 | Double down | Commit, increase |
-| Deep dive | Analysis, examination |
+| Deep dive | Look at, study |
 | Take a step back | Reconsider |
 | Moving forward | Next, from now |
 | Circle back | Return to, revisit |
@@ -70,6 +70,7 @@ Specific offenders:
 - "inevitably"
 - "interestingly"
 - "importantly"
+- "notably"
 - "crucially"
 
 Also cut these filler phrases:
@@ -77,6 +78,7 @@ Also cut these filler phrases:
 - "At its core"
 - "In today's [X]"
 - "It's worth noting"
+- "It bears mentioning"
 - "At the end of the day"
 - "When it comes to"
 - "In a world where"

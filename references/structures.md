@@ -62,6 +62,7 @@ These announce insight rather than deliver it.
 |---------|---------|
 | "By the time X, I was Y." | Narrative template |
 | "X that isn't Y" | Indirect. Say "X is broken" |
+| "From X to Y" where X and Y sit on no scale | False range. Nothing lies between "innovation" and "cultural transformation." Name the items. |
 
 ## False Agency
 
@@ -93,8 +94,22 @@ Test: does the number count things in the world, or things on the page? "Three s
 | "I found 12 issues; 3 are critical" | Same. Lead with the critical issues. |
 | "Covered 4 of 5 areas" / "All 8 points addressed" | Coverage score for the writing itself |
 | "That's 3 changes in total." | Closing tally. Adds nothing. |
+| "The first wall is... The second wall is..." | Listicle dressed as prose. Open each paragraph on its point. |
 
 **Instead:** Drop the number. If some items matter more, name them: "Methods B and E matter; skip the rest." Keep a count only when it is the answer the reader asked for ("How many tests fail?") or counts something outside the text.
+
+## Superficial Analysis
+
+A trailing "-ing" clause that pins significance onto a plain fact. The fact is true; the clause is decoration.
+
+| Pattern | Problem |
+|---------|---------|
+| "..., highlighting its importance" | Asserts significance without showing it |
+| "..., reflecting broader trends" | Names no trend |
+| "..., underscoring its role as a dynamic hub" | Inflates a mundane fact |
+| "..., contributing to the region's rich heritage" | Legacy talk with no content |
+
+**Instead:** End the sentence at the fact. If the effect matters, state it as its own claim with evidence: "Visitor numbers doubled after 2010."
 
 ## Narrator-from-a-Distance
 
@@ -148,4 +163,5 @@ Wh- openers become a crutch. "What makes this hard is..." becomes "The constrain
 | Pattern | Problem |
 |---------|---------|
 | Lazy extremes (every, always, never, everyone, everybody, nobody) | False authority. Use specifics instead of sweeping claims. |
+| Nominalisations ("conduct an analysis," "make a decision," "provide support") | Latinate padding. Use the verb: analyse, decide, support. |
 | All adverbs (-ly words, "really," "just," "literally," "genuinely," "honestly," "simply," "actually") | Empty emphasis. See phrases.md for full list. |

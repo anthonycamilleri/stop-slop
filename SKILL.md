@@ -22,7 +22,7 @@ Eliminate predictable AI writing patterns from prose.
 
 5. **Put the reader in the room.** No narrator-from-a-distance voice. "You" beats "People." Specifics beat abstractions.
 
-6. **Vary rhythm.** Mix sentence lengths. Two items beat three. End paragraphs differently. No em dashes.
+6. **Vary rhythm.** Mix sentence lengths. Two items beat three. End paragraphs differently. No em dashes. Use semicolons and parentheses where they fit. Don't chain clauses with "and."
 
 7. **Trust readers.** State facts directly. Skip softening, justification, hand-holding.
 
@@ -44,6 +44,7 @@ Before delivering prose:
 - Vague declarative ("The implications are significant")? Name the specific implication.
 - Narrator-from-a-distance ("Nobody designed this")? Put the reader in the scene.
 - Meta-joiners ("The rest of this essay...")? Delete. Let the essay move.
+- Sentence ends in an "-ing" clause claiming significance ("highlighting its importance")? Cut the clause.
 - A number that counts your own text (in a title, list intro, or summary)? Delete it. Name the items that matter.
 
 ## Scoring
