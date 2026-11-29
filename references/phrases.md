@@ -54,6 +54,8 @@ Replace with plain language.
 
 Kill all adverbs. No -ly words. No softeners, no intensifiers, no hedges.
 
+Exception: keep logical operators ("only," "also," "not," "still," "even"). They carry meaning, not emphasis.
+
 Specific offenders:
 
 - "really"

@@ -35,7 +35,7 @@ stop-slop/
 
 **Banned phrases** - Throat-clearing openers, emphasis crutches, business jargon, all adverbs, vague declaratives, meta-commentary. See `references/phrases.md`.
 
-**Structural clichés** - Binary contrasts, negative listings, dramatic fragmentation, rhetorical setups, false agency, self-counting, superficial analysis, false ranges, narrator-from-a-distance voice, passive voice. See `references/structures.md`.
+**Structural clichés** - Binary contrasts, negative listings, dramatic fragmentation, rhetorical setups, false agency, self-counting, superficial analysis, false ranges, argument gaps, narrator-from-a-distance voice, passive voice. See `references/structures.md`.
 
 **Sentence-level rules** - No Wh- sentence starters, no em dashes, no staccato fragmentation, no lazy extremes, active voice required.
 
