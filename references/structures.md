@@ -79,6 +79,23 @@ Giving inanimate things human verbs. Complaints don't "become" fixes. Bets don't
 
 **Instead:** Name the human. "The team fixed it that week" beats "the complaint becomes a fix." If no specific person fits, use "you" to put the reader in the seat.
 
+## Self-Counting
+
+Numbers that describe the text instead of the subject. The writer counts their own list, sections, or findings and reports the tally as if it were information. It reads as rigor. It tells the reader nothing the list doesn't already show.
+
+Test: does the number count things in the world, or things on the page? "Three servers failed" is a fact. "Three key takeaways" is bookkeeping.
+
+| Pattern | Problem |
+|---------|---------|
+| "## 5 Key Takeaways" / "Findings (7)" | Count as heading. Name the topic instead. |
+| "Four reasons this works:" / "Here are 3 ways to..." | Announced tally before a list the reader can see |
+| "6 methods described, 2 are important" | Triage stat. The reader still doesn't know which 2. |
+| "I found 12 issues; 3 are critical" | Same. Lead with the critical issues. |
+| "Covered 4 of 5 areas" / "All 8 points addressed" | Coverage score for the writing itself |
+| "That's 3 changes in total." | Closing tally. Adds nothing. |
+
+**Instead:** Drop the number. If some items matter more, name them: "Methods B and E matter; skip the rest." Keep a count only when it is the answer the reader asked for ("How many tests fail?") or counts something outside the text.
+
 ## Narrator-from-a-Distance
 
 Floating above the scene instead of putting the reader in it.
